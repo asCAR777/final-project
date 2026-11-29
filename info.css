@@ -55,11 +55,12 @@ body {
     width: min(900px, 100%);
     margin: 0 auto;
     padding: 10px 0 80px;
+    font-family: myfont3;
 }
 
 .info-content h1 {
     margin: 0 23px 8px;
-    font-family: "Open Sans", Arial, Helvetica, sans-serif;
+    font-family: myfont3;
     font-size: clamp(56px, 9vw, 88px);
     font-weight: 700;
     line-height: 1.15;
@@ -192,6 +193,11 @@ body {
     height: 280px;
     margin-top: auto;
     border: 0;
+}
+
+@font-face {
+    font-family: myfont3;
+    src: url(./fonts/RobotoSlab-VariableFont_wght.ttf);
 }
 
 @media (max-width: 700px) {

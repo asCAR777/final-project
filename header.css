@@ -20,7 +20,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: clamp(48px, 12vw, 160px);
+    gap: clamp(24px, 4vw, 54px);
     min-height: 46px;
     padding: 0 32px 0 0;
 }
@@ -60,7 +60,7 @@ body {
 .nav-list {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: clamp(12px, 1.8vw, 22px);
     list-style: none;
 }
 

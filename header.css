@@ -1,9 +1,17 @@
+@font-face {
+    font-family: myfont4;
+    src: url('./fonts/Montserrat-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
 body {
     width: 100%;
     margin: 0;
     background-color: #ffffff;
     color: #171717;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: myfont4, Arial, sans-serif;
 }
 
 .site-header {
@@ -150,20 +158,33 @@ body {
     }
 
     .site-nav {
-        display: none;
-        width: 100%;
-        margin-left: 0;
-    }
-
-    .menu-checkbox:checked ~ .site-nav {
-        display: block;
+        box-sizing: border-box;
         position: absolute;
         top: 100%;
         right: 0;
         left: 0;
+        width: 100%;
+        margin-left: 0;
+        max-height: 0;
+        overflow: hidden;
+        padding: 0 20px;
+        border-bottom: 1px solid transparent;
+        background-color: #ffffff;
+        opacity: 0;
+        transform: translateY(-8px) scaleY(0.96);
+        transform-origin: top;
+        visibility: hidden;
+        transition: max-height 280ms ease, opacity 180ms ease, transform 280ms ease, visibility 0s linear 280ms;
+    }
+
+    .menu-checkbox:checked ~ .site-nav {
+        max-height: 500px;
         padding: 8px 20px 12px;
         border-bottom: 1px solid #e8e8e8;
-        background-color: #ffffff;
+        opacity: 1;
+        transform: translateY(0) scaleY(1);
+        visibility: visible;
+        transition: max-height 280ms ease, opacity 180ms ease, transform 280ms ease, visibility 0s;
     }
 
     .nav-list {
@@ -186,6 +207,12 @@ body {
     .menu-checkbox,
     .menu-toggle {
         display: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .site-nav {
+        transition: none;
     }
 }
 

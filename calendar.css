@@ -1,22 +1,16 @@
 @font-face {
-    font-family: "Archivo Black";
-    src: url("./fonts/ArchivoBlack-Regular.ttf") format("truetype");
-    font-weight: 400;
-    font-display: swap;
+  font-family: 'myfont';
+  src: url('./fonts/ArchivoBlack-Regular.ttf') format('truetype');
 }
 
 @font-face {
-    font-family: "Roboto Slab";
-    src: url("./fonts/RobotoSlab-VariableFont_wght.ttf") format("truetype");
-    font-weight: 100 900;
-    font-display: swap;
+  font-family: 'myfont3';
+  src: url('./fonts/RobotoSlab-VariableFont_wght.ttf') format('truetype');
 }
 
 @font-face {
-    font-family: "Cormorant Garamond";
-    src: url("./fonts/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
-    font-weight: 300 700;
-    font-display: swap;
+  font-family: 'myfont2';
+  src: url('./fonts/CormorantGaramond-VariableFont_wght.ttf') format('truetype');
 }
 
 html,
@@ -35,7 +29,7 @@ body {
     flex-direction: column;
     padding-top: 46px;
     color: #171717;
-    font-family: "Roboto Slab", Georgia, serif;
+    font-family: Arial, Helvetica, sans-serif;
 }
 
 .calendar-main {
@@ -44,6 +38,7 @@ body {
     width: min(1120px, 100%);
     margin: 0 auto;
     padding: 48px 24px 64px;
+    font-family: 'myfont3', Georgia, serif;
     animation: calendar-enter 550ms ease-out both;
 }
 
@@ -54,6 +49,7 @@ body {
 .calendar-eyebrow {
     margin: 0 0 10px;
     color: #557b55;
+    font-family: 'myfont', Arial, sans-serif;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 0.14em;
@@ -61,7 +57,7 @@ body {
 
 .calendar-intro h1 {
     margin: 0;
-    font-family: "Archivo Black", Arial, sans-serif;
+    font-family: 'myfont', Arial, sans-serif;
     font-size: clamp(32px, 5vw, 54px);
     line-height: 1.1;
 }
@@ -69,7 +65,9 @@ body {
 .calendar-subtitle {
     margin: 10px 0 0;
     color: #666666;
+    font-family: 'myfont2', Georgia, serif;
     font-size: 15px;
+    font-weight: 600;
     line-height: 1.5;
 }
 
@@ -103,7 +101,7 @@ body {
 
 .calendar-toolbar h2 {
     margin: 0;
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: 'myfont2', Georgia, serif;
     font-size: 25px;
     font-weight: 700;
     text-align: center;
@@ -246,7 +244,7 @@ body {
 
 .event-panel-heading h2 {
     margin: 0;
-    font-family: "Cormorant Garamond", Georgia, serif;
+    font-family: 'myfont2', Georgia, serif;
     font-size: 20px;
     font-weight: 700;
 }
@@ -291,10 +289,12 @@ body {
     justify-content: center;
     border: 1px solid #e5e5e1;
     background-color: #fafaf8;
+    font-family: 'myfont2', Georgia, serif;
 }
 
 .event-card time span {
     color: #557b55;
+    font-family: 'myfont', Arial, sans-serif;
     font-size: 9px;
     font-weight: 700;
 }
@@ -306,7 +306,7 @@ body {
 
 .event-card h3 {
     margin: 0 0 5px;
-    font-family: "Roboto Slab", Georgia, serif;
+    font-family: 'myfont2', Georgia, serif;
     font-size: 13px;
     font-weight: 700;
 }
@@ -558,7 +558,7 @@ body {
     }
 
     .event-card h3 {
-        font-size: 11px;
+        font-size: 14px;
     }
 
     .event-card p {

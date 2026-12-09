@@ -86,11 +86,14 @@ body {
     background: #000000;
     overflow: hidden;
     border-radius: 6px;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #202020;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .featured-video-image:hover {
-    box-shadow: 0 8px 30px rgba(255, 255, 255, 0.12);
+    border-color: #555555;
+    box-shadow: 0 12px 34px rgba(255, 255, 255, 0.16);
+    transform: translateY(-3px);
 }
 
 .featured-video-player {
@@ -119,7 +122,12 @@ body {
     outline-offset: 3px;
     border-radius: 6px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeInUp 0.55s ease-out both;
 }
+
+.video-thumb:nth-child(2) { animation-delay: 70ms; }
+.video-thumb:nth-child(3) { animation-delay: 140ms; }
+.video-thumb:nth-child(4) { animation-delay: 210ms; }
 
 .video-thumb:hover {
     transform: translateY(-4px);
@@ -326,5 +334,17 @@ body.poster-page {
 @media (max-width: 480px) {
     :root {
         --footer-height: 420px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .videos-main,
+    .featured-video-image,
+    .video-thumb,
+    .video-thumb img,
+    .thumb-overlay,
+    .thumb-play-icon {
+        animation: none;
+        transition: none;
     }
 }

@@ -84,6 +84,13 @@ body {
     border: 1px solid #e1e1dd;
     background-color: #ffffff;
     box-shadow: 0 8px 26px rgb(0 0 0 / 4%);
+    transition: box-shadow 220ms ease, transform 220ms ease;
+}
+
+.calendar-panel:hover,
+.event-panel:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 32px rgb(0 0 0 / 8%);
 }
 
 .calendar-panel {
@@ -313,7 +320,7 @@ body {
 
 .event-card p {
     margin: 0;
-    color: #777777;
+    color: #666666;
     font-size: 10px;
     line-height: 1.4;
 }
@@ -328,7 +335,7 @@ body {
 
 .event-note {
     margin: 8px 0 0;
-    color: #888888;
+    color: #666666;
     font-size: 10px;
     line-height: 1.4;
 }

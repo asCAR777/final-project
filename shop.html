@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adventure Shop | On The Move</title>
+    <link rel="stylesheet" href="./reset.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="./header.css">
+    <link rel="stylesheet" href="./shop.css">
+    <link rel="stylesheet" href="./msg.css">
+</head>
+<body>
+    <header class="site-header" id="home">
+        <div class="header-inner">
+            <a class="site-brand" href="./home.html" aria-label="On The Move home">On The Move</a>
+            <input class="menu-checkbox visually-hidden" type="checkbox" id="menu-checkbox" aria-label="Toggle navigation menu">
+            <label class="menu-toggle" for="menu-checkbox">
+                <i class="menu-open-icon fa-solid fa-bars" aria-hidden="true"></i>
+                <i class="menu-close-icon fa-solid fa-xmark" aria-hidden="true"></i>
+                <span class="visually-hidden">Menu</span>
+            </label>
+            <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a class="nav-link" href="./home.html">Home</a></li>
+                    <li><a class="nav-link" href="./allposts.html">Blog</a></li>
+                    <li><a class="nav-link" href="./videos.html">Videos</a></li>
+                    <li><a class="nav-link" href="./calendar.html">Calendar</a></li>
+                    <li><a class="nav-link nav-link-current" href="./shop.html" aria-current="page">Shop</a></li>
+                    <li><a class="nav-link" href="./info.html">Info</a></li>
+                </ul>
+            </nav>
+            <div class="social-icons" aria-hidden="true">
+                <i class="fa-brands fa-facebook-f"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-x-twitter"></i>
+            </div>
+        </div>
+    </header>
+
+    <main class="shop-main">
+        <section class="shop-hero" aria-labelledby="shop-title">
+            <p class="shop-eyebrow">ON THE MOVE OUTFITTERS</p>
+            <h1 id="shop-title">Adventure starts with good gear.</h1>
+            <p>Trail-ready picks for mountain biking, hiking, and nights under the stars.</p>
+        </section>
+
+        <div class="shop-layout">
+            <section class="shop-catalog" aria-label="Outdoor gear">
+                <div class="shop-section-heading">
+                    <div>
+                        <p class="shop-eyebrow">RIDE, HIKE, EXPLORE</p>
+                        <h2>Gear for the way out there</h2>
+                    </div>
+                    <span>8 trail-tested picks</span>
+                </div>
+
+                <section class="product-group" aria-labelledby="ride-heading">
+                    <h3 id="ride-heading">Mountain biking</h3>
+                    <div class="product-grid">
+                        <article class="product-card">
+                            <a class="product-link" href="./shop-details.html#trail-bike" aria-label="View Summit Trail 29 mountain bike details">
+                                <div class="product-image">
+                                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Freeride_Mountain_Biking.jpg" alt="Freeride mountain biker launching from a dirt jump" loading="lazy">
+                                    <span class="product-badge">RIDER FAVORITE</span>
+                                </div>
+                                <div class="product-copy">
+                                    <p class="product-category">BIKES</p>
+                                    <h4>Summit Trail 29</h4>
+                                    <p class="product-description">A full-suspension trail bike made for big climbs and rough descents.</p>
+                                    <span class="product-price">$1,249.00</span>
+                                    <span class="product-cta">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                </div>
+                            </a>
+                            <button class="add-to-cart-button" type="button" disabled aria-label="Add Summit Trail 29 to cart (demo only)">
+                                Add to cart <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+                            </button>
+                        </article>
+
+                        <article class="product-card">
+                            <a class="product-link" href="./shop-details.html#trail-helmet" aria-label="View RidgeLine full-face mountain bike helmet details">
+                                <div class="product-image">
+                                    <img src="https://images.pexels.com/photos/37786585/pexels-photo-37786585.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Mountain biker wearing a helmet and holding a spare helmet on a forest trail" loading="lazy">
+                                    <span class="product-badge">NEW</span>
+                                </div>
+                                <div class="product-copy">
+                                    <p class="product-category">PROTECTION</p>
+                                    <h4>RidgeLine Full-Face MTB Helmet</h4>
+                                    <p class="product-description">Full-face coverage and a secure fit for downhill trails and big jumps.</p>
+                                    <span class="product-price">$89.00</span>
+                                    <span class="product-cta">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                </div>
+                            </a>
+                            <button class="add-to-cart-button" type="button" disabled aria-label="Add RidgeLine Full-Face MTB Helmet to cart (demo only)">
+                                Add to cart <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+                            </button>
+                        </article>
+
+                        <article class="product-card">
+                            <a class="product-link" href="./shop-details.html#trail-gloves" aria-label="View Switchback riding gloves details">
+                                <div class="product-image">
+                                    <img src="https://images.pexels.com/photos/11715045/pexels-photo-11715045.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Mountain biker's gloved hand holding the handlebar and brake lever" loading="lazy">
+                                </div>
+                                <div class="product-copy">
+                                    <p class="product-category">APPAREL</p>
+                                    <h4>Switchback Riding Gloves</h4>
+                                    <p class="product-description">Grippy palms and breathable fabric for all-day rides.</p>
+                                    <span class="product-price">$35.00</span>
+                                    <span class="product-cta">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                </div>
+                            </a>
+                            <button class="add-to-cart-button" type="button" disabled aria-label="Add Switchback Riding Gloves to cart (demo only)">
+                                Add to cart <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+                            </button>
+                        </article>
+
+                        <article class="product-card">
+                            <a class="product-link" href="./shop-details.html#repair-kit" aria-label="View TrailFix bike repair kit details">
+                                <div class="product-image">
+                                    <img src="https://images.pexels.com/photos/8926739/pexels-photo-8926739.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=800" alt="Cyclist using a hand tool to adjust bicycle wheel spokes" loading="lazy">
+                                </div>
+                                <div class="product-copy">
+                                    <p class="product-category">BIKE TOOLS</p>
+                                    <h4>TrailFix Repair Kit</h4>
+                                    <p class="product-description">Compact essentials to help handle trailside fixes.</p>
+                                    <span class="product-price">$28.00</span>
+                                    <span class="product-cta">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                </div>
+                            </a>
+                            <button class="add-to-cart-button" type="button" disabled aria-label="Add TrailFix Repair Kit to cart (demo only)">
+                                Add to cart <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+                            </button>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="product-group" aria-labelledby="camp-heading">
+                    <h3 id="camp-heading">Hiking & camping</h3>
+                    <div class="product-grid">
+                        <article class="product-card">
+                            <a class="product-link" href="./shop-details.html#hydration-pack" aria-label="View Daybreak hydration pack details">
+                                <div class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1622260614153-03223fb72052?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Backpack for a day outdoors" loading="lazy">
+                                </div>
+                                <div class="product-copy">
+                                    <p class="product-category">PACKS</p>
+                                    <h4>Daybreak Hydration Pack</h4>
+                                    <p class="product-description">A comfortable day pack with room for trail essentials.</p>
+                                    <span class="product-price">$64.00</span>
+                                    <span class="product-cta">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                </div>
+                            </a>
+                            <button class="add-to-cart-button" type="button" disabled aria-label="Add Daybreak Hydration Pack to cart (demo only)">
+                                Add to cart <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+                            </button>
+                        </article>
+
+                        <article class="product-card">
+                            <a class="product-link" href="./shop-details.html#camp-tent" aria-label="View Wildwood two-person tent details">
+                                <div class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1478131143081-80f7f84ca84d?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Tent set up at a quiet woodland campsite" loading="lazy">
+                                    <span class="product-badge">WEEKEND PICK</span>
+                                </div>
+                                <div class="product-copy">
+                                    <p class="product-category">CAMPING</p>
+                                    <h4>Wildwood 2-Person Tent</h4>
+                                    <p class="product-description">A cozy shelter for weekend trips and starry nights.</p>
+                                    <span class="product-price">$189.00</span>
+                                    <span class="product-cta">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                </div>
+                            </a>
+                            <button class="add-to-cart-button" type="button" disabled aria-label="Add Wildwood 2-Person Tent to cart (demo only)">
+                                Add to cart <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+                            </button>
+                        </article>
+
+                        <article class="product-card">
+                            <a class="product-link" href="./shop-details.html#hiking-boots" aria-label="View Switchback hiking boots details">
+                                <div class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Durable shoes for active outdoor days" loading="lazy">
+                                </div>
+                                <div class="product-copy">
+                                    <p class="product-category">FOOTWEAR</p>
+                                    <h4>Switchback Hiking Boots</h4>
+                                    <p class="product-description">Supportive all-terrain comfort for long days outside.</p>
+                                    <span class="product-price">$149.00</span>
+                                    <span class="product-cta">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                </div>
+                            </a>
+                            <button class="add-to-cart-button" type="button" disabled aria-label="Add Switchback Hiking Boots to cart (demo only)">
+                                Add to cart <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+                            </button>
+                        </article>
+
+                        <article class="product-card">
+                            <a class="product-link" href="./shop-details.html#camp-lantern" aria-label="View CampGlow lantern details">
+                                <div class="product-image">
+                                    <img src="https://images.unsplash.com/photo-1504851149312-7a075b496cc7?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Warm light at a campsite after sunset" loading="lazy">
+                                </div>
+                                <div class="product-copy">
+                                    <p class="product-category">CAMPING</p>
+                                    <h4>CampGlow Mini Lantern</h4>
+                                    <p class="product-description">A pocket-size glow for camp kitchens and tents.</p>
+                                    <span class="product-price">$32.00</span>
+                                    <span class="product-cta">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                                </div>
+                            </a>
+                            <button class="add-to-cart-button" type="button" disabled aria-label="Add CampGlow Mini Lantern to cart (demo only)">
+                                Add to cart <i class="fa-solid fa-cart-plus" aria-hidden="true"></i>
+                            </button>
+                        </article>
+                    </div>
+                </section>
+            </section>
+
+            <aside class="cart-preview" aria-labelledby="cart-title">
+                <div class="cart-heading">
+                    <div>
+                        <p class="shop-eyebrow">SAMPLE CART</p>
+                        <h2 id="cart-title">Your trail kit</h2>
+                    </div>
+                    <span class="cart-count" aria-label="3 sample items">3</span>
+                </div>
+                <p class="cart-note">A preview cart with example items.</p>
+                <ul class="cart-items">
+                    <li>
+                        <span class="cart-item-icon"><i class="fa-solid fa-helmet-safety" aria-hidden="true"></i></span>
+                        <span class="cart-item-name">RidgeLine Full-Face MTB Helmet<small>Qty 1</small></span>
+                        <strong>$89</strong>
+                    </li>
+                    <li>
+                        <span class="cart-item-icon"><i class="fa-solid fa-person-hiking" aria-hidden="true"></i></span>
+                        <span class="cart-item-name">Daybreak Hydration Pack<small>Qty 1</small></span>
+                        <strong>$64</strong>
+                    </li>
+                    <li>
+                        <span class="cart-item-icon"><i class="fa-solid fa-mitten" aria-hidden="true"></i></span>
+                        <span class="cart-item-name">Switchback Riding Gloves<small>Qty 1</small></span>
+                        <strong>$35</strong>
+                    </li>
+                </ul>
+                <div class="cart-subtotal">
+                    <span>Example subtotal</span>
+                    <strong>$188.00</strong>
+                </div>
+                <p class="cart-disclaimer">Demo only — add buttons and the sample cart are not interactive.</p>
+                <a class="cart-browse-link" href="#shop-title">Browse gear <i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+            </aside>
+        </div>
+    </main>
+
+    <iframe class="site-footer-frame" src="./footer.html" title="Site footer" scrolling="no"></iframe>
+    <div class="message-icon" aria-hidden="true"><i class="bi bi-chat-left-text-fill"></i></div>
+</body>
+</html>

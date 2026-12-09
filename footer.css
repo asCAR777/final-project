@@ -38,6 +38,13 @@ body {
     height: 100px;
     overflow: hidden;
     border-radius: 50%;
+    border: 2px solid #333333;
+    transition: border-color 240ms ease, transform 240ms ease;
+}
+
+.footer-img:hover {
+    border-color: #a7a7a7;
+    transform: scale(1.04);
 }
 
 .footer-img img {
@@ -64,7 +71,7 @@ body {
 .footer-description {
     max-width: 680px;
     margin: 0 0 18px;
-    color: #999999;
+    color: #b2b2b2;
     font-size: 13px;
     line-height: 1.4;
 }
@@ -76,6 +83,13 @@ body {
     font-size: 13px;
     text-decoration: underline;
     text-underline-offset: 3px;
+    transition: color 180ms ease, text-decoration-color 180ms ease, transform 180ms ease;
+}
+
+.footer-contact-link:hover {
+    color: #a8cda8;
+    text-decoration-color: #a8cda8;
+    transform: translateX(3px);
 }
 
 .footer-social-links {
@@ -86,6 +100,15 @@ body {
     color: #999999;
     font-size: 16px;
     list-style: none;
+}
+
+.footer-social-links i {
+    transition: color 180ms ease, transform 180ms ease;
+}
+
+.footer-social-links i:hover {
+    color: #ffffff;
+    transform: translateY(-3px) scale(1.08);
 }
 
 .footer-social-area {
@@ -104,7 +127,7 @@ body {
 
 .footer-extra p {
     margin: 0;
-    color: #777777;
+    color: #999999;
     font-size: 11px;
 }
 
@@ -115,6 +138,14 @@ body {
 .footer-contact-link:focus-visible {
     outline: 2px solid #ffffff;
     outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-img,
+    .footer-contact-link,
+    .footer-social-links i {
+        transition: none;
+    }
 }
 
 @media (max-width: 600px) {

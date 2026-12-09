@@ -73,6 +73,7 @@ body {
 }
 
 .nav-link {
+    position: relative;
     display: inline-flex;
     align-items: center;
     min-height: 46px;
@@ -80,12 +81,30 @@ body {
     font-size: 14px;
     font-weight: 600;
     text-decoration: none;
-    transition: color 160ms ease;
+    transition: color 160ms ease, transform 160ms ease;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 8px;
+    left: 0;
+    height: 2px;
+    background-color: #557b55;
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 180ms ease;
 }
 
 .nav-link:hover,
 .nav-link-current {
     color: #557b55;
+}
+
+.nav-link:hover::after,
+.nav-link-current::after {
+    transform: scaleX(1);
 }
 
 .nav-link-current {
@@ -98,6 +117,15 @@ body {
     gap: 17px;
     color: #171717;
     font-size: 17px;
+}
+
+.social-icons i {
+    transition: color 180ms ease, transform 180ms ease;
+}
+
+.social-icons i:hover {
+    color: #557b55;
+    transform: translateY(-3px);
 }
 
 .site-brand:focus-visible,
@@ -211,6 +239,9 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .nav-link,
+    .nav-link::after,
+    .social-icons i,
     .site-nav {
         transition: none;
     }
